@@ -128,6 +128,7 @@ A collection of LeetCode questions, a path to master DSA
 | [0735-asteroid-collision](https://github.com/Ayushm28114/Data-Structure-and-Algorithm/tree/main/0735-asteroid-collision/) | Medium |
 | [0832-flipping-an-image](https://github.com/Ayushm28114/Data-Structure-and-Algorithm/tree/main/0832-flipping-an-image/) | Easy |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Ayushm28114/Data-Structure-and-Algorithm/tree/master/0852-peak-index-in-a-mountain-array) |
+| [0860-lemonade-change](https://github.com/Ayushm28114/Data-Structure-and-Algorithm/tree/main/0860-lemonade-change/) | Easy |
 | [0867-transpose-matrix](https://github.com/Ayushm28114/Data-Structure-and-Algorithm/tree/main/0867-transpose-matrix/) | Easy |
 | [0875-koko-eating-bananas](https://github.com/Ayushm28114/Data-Structure-and-Algorithm/tree/master/0875-koko-eating-bananas) |
 | [0877-stone-game](https://github.com/Ayushm28114/Data-Structure-and-Algorithm/tree/main/0877-stone-game/) | Medium |
@@ -176,6 +177,7 @@ A collection of LeetCode questions, a path to master DSA
 | [0011-container-with-most-water](https://github.com/Ayushm28114/Data-Structure-and-Algorithm/tree/master/0011-container-with-most-water) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Ayushm28114/Data-Structure-and-Algorithm/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0409-longest-palindrome](https://github.com/Ayushm28114/Data-Structure-and-Algorithm/tree/main/0409-longest-palindrome/) | Easy |
+| [0860-lemonade-change](https://github.com/Ayushm28114/Data-Structure-and-Algorithm/tree/main/0860-lemonade-change/) | Easy |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Ayushm28114/Data-Structure-and-Algorithm/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Ayushm28114/Data-Structure-and-Algorithm/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 ## Matrix
