@@ -122,6 +122,7 @@ A collection of LeetCode questions, a path to master DSA
 | [0229-majority-element-ii](https://github.com/Ayushm28114/Data-Structure-and-Algorithm/tree/main/0229-majority-element-ii/) | Medium |
 | [0268-missing-number](https://github.com/Ayushm28114/Data-Structure-and-Algorithm/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/Ayushm28114/Data-Structure-and-Algorithm/tree/master/0283-move-zeroes) |
+| [0303-range-sum-query-immutable](https://github.com/Ayushm28114/Data-Structure-and-Algorithm/tree/main/0303-range-sum-query-immutable/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/Ayushm28114/Data-Structure-and-Algorithm/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/Ayushm28114/Data-Structure-and-Algorithm/tree/main/0414-third-maximum-number/) | Easy |
 | [0435-non-overlapping-intervals](https://github.com/Ayushm28114/Data-Structure-and-Algorithm/tree/main/0435-non-overlapping-intervals/) | Medium |
@@ -453,6 +454,7 @@ A collection of LeetCode questions, a path to master DSA
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Ayushm28114/Data-Structure-and-Algorithm/tree/main/0209-minimum-size-subarray-sum/) | Medium |
+| [0303-range-sum-query-immutable](https://github.com/Ayushm28114/Data-Structure-and-Algorithm/tree/main/0303-range-sum-query-immutable/) | Easy |
 | [0724-find-pivot-index](https://github.com/Ayushm28114/Data-Structure-and-Algorithm/tree/main/0724-find-pivot-index/) | Easy |
 | [1732-find-the-highest-altitude](https://github.com/Ayushm28114/Data-Structure-and-Algorithm/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [2640-find-the-score-of-all-prefixes-of-an-array](https://github.com/Ayushm28114/Data-Structure-and-Algorithm/tree/main/2640-find-the-score-of-all-prefixes-of-an-array/) | Medium |
@@ -492,4 +494,8 @@ A collection of LeetCode questions, a path to master DSA
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0700-search-in-a-binary-search-tree](https://github.com/Ayushm28114/Data-Structure-and-Algorithm/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
+## Design
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0303-range-sum-query-immutable](https://github.com/Ayushm28114/Data-Structure-and-Algorithm/tree/main/0303-range-sum-query-immutable/) | Easy |
 <!---LeetCode Topics End-->
