@@ -1,9 +1,7 @@
-        # gain = lambda map(gain[x]: gain[x]+gain[x-1]) for x in range(1,len(gain))
-        # return max(gain)
-
 class Solution:
-    def largestAltitude(self, gain: List[int]) -> int:
-        for i in range(1, len(gain)):
-            gain[i]+=gain[i-1]
+    def largestAltitude(self, gain: list[int]) -> int:
         
-        return max(max(gain),0)
+        for i in range(1, len(gain)):
+            gain[i] = gain[i-1] + gain[i]
+        
+        return max(max(gain), 0)
