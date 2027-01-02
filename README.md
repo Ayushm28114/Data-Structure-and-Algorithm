@@ -128,6 +128,7 @@ A collection of LeetCode questions, a path to master DSA
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Ayushm28114/Data-Structure-and-Algorithm/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
 | [0643-maximum-average-subarray-i](https://github.com/Ayushm28114/Data-Structure-and-Algorithm/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0704-binary-search](https://github.com/Ayushm28114/Data-Structure-and-Algorithm/tree/main/0704-binary-search/) | Easy |
+| [0724-find-pivot-index](https://github.com/Ayushm28114/Data-Structure-and-Algorithm/tree/main/0724-find-pivot-index/) | Easy |
 | [0735-asteroid-collision](https://github.com/Ayushm28114/Data-Structure-and-Algorithm/tree/main/0735-asteroid-collision/) | Medium |
 | [0832-flipping-an-image](https://github.com/Ayushm28114/Data-Structure-and-Algorithm/tree/main/0832-flipping-an-image/) | Easy |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Ayushm28114/Data-Structure-and-Algorithm/tree/master/0852-peak-index-in-a-mountain-array) |
@@ -452,6 +453,7 @@ A collection of LeetCode questions, a path to master DSA
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Ayushm28114/Data-Structure-and-Algorithm/tree/main/0209-minimum-size-subarray-sum/) | Medium |
+| [0724-find-pivot-index](https://github.com/Ayushm28114/Data-Structure-and-Algorithm/tree/main/0724-find-pivot-index/) | Easy |
 | [1732-find-the-highest-altitude](https://github.com/Ayushm28114/Data-Structure-and-Algorithm/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [2640-find-the-score-of-all-prefixes-of-an-array](https://github.com/Ayushm28114/Data-Structure-and-Algorithm/tree/main/2640-find-the-score-of-all-prefixes-of-an-array/) | Medium |
 ## Pigeonhole Principle
